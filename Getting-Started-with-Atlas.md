@@ -18,13 +18,13 @@ Getting past the welcome page.
 1. choose your language and theme (I recommend dark)
 2. click "dont show this on next startup"
 3. open the mod manager or close the welcome page.
-<img width="2011" height="1356" alt="grafik" src="https://github.com/user-attachments/assets/3c019959-6af8-4e9b-a5cb-ddfa4e197ea4" />
+<img width="400" height="595" alt="grafik" src="https://github.com/user-attachments/assets/3c019959-6af8-4e9b-a5cb-ddfa4e197ea4" />
 
 4. click "Add direct Installation".
 5. browse for your Mod Folder (the folder where you create your mod).
 6. rightclick the mod and click "Open for Editing".
 7. you can now open the universe view or go to "Tools" in menubar and start editing!
-<img width="2011" height="1356" alt="grafik" src="https://github.com/user-attachments/assets/12a95c4f-8904-487d-b28e-be11bdc8aeff" />
+<img width="400" height="595" alt="grafik" src="https://github.com/user-attachments/assets/12a95c4f-8904-487d-b28e-be11bdc8aeff" />
 
 
 
